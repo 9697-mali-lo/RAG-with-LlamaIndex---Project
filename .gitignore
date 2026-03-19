@@ -1,0 +1,49 @@
+# --- AI & Environment Secrets (CRITICAL) ---
+.env
+*.env
+.env.local
+.env.*.local
+project_knowledge.json
+
+# --- Python & RAG Agent ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+build/
+dist/
+.ipynb_checkpoints/
+storage/
+*.log
+
+# --- Node / React (Frontend) ---
+node_modules/
+/build
+/dist
+/dist-ssr
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.eslintcache
+*.local
+
+# --- Editor & IDEs ---
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.swp
+*.bak
+
+# --- Logs ---
+logs
+*.log
